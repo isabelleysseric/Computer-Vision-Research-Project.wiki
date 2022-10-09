@@ -90,7 +90,7 @@
 
 
 ## Résultats
-<p align='justify'>Finalement l’étudiante réussit à trouver, tester et segmenter l’ensemble de données de panoramas du laboratoire de recherche LVSN. Ses résultats vont permettre de pouvoir décrire le contenu des scènes du jeu de données et comprendre l’impact de chaque élément sur l’aspect photopique et mélanopique de la lumière et éventuellement créer de meilleurs espaces de vie pour les gens qui travaillent et habitent dans le grand nord. Ultimement, le jeu de données calibré permettra d’apprendre à prédire ces mesures à partir d’une seule image.</p>
+<p align='justify'>Finalement il a été possible de trouver, tester et segmenter l’ensemble de données de panoramas du laboratoire de recherche LVSN. Ces résultats vont permettre de pouvoir décrire le contenu des scènes du jeu de données et de comprendre l’impact de chaque élément sur l’aspect photopique et mélanopique de la lumière et éventuellement créer de meilleurs espaces de vie pour les gens qui travaillent et habitent dans le grand nord. Ultimement, le jeu de données calibré permettra d’apprendre à prédire ces mesures à partir d’une seule image.</p>
 <br/>
 
 <p align='center'>
