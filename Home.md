@@ -77,8 +77,8 @@
 
 ## Tester des algorithmes
 <p align='justify'>Tout d’abord, l’étudiante testa le modèle Deeplab de Pytorch sur quelques images, puis sur le jeu de données COCO Détection. Pour se faire elle dû installer l’application de COCO afin de pouvoir lire les images avec leur annotations et les manipuler.</p><br/>
-Par la suite, elle essaya de tester le jeu de données de Matterport3D mais la génération des masques pour chaque image ne put fonctionner. Elle rencontra quelques problèmes, essaya de les résoudre, de changer de stratégie pour finalement réaliser qu’il n’était pas possible de remplir cette tâche. Le manque de support pour Matterport3D et le langage obsolète utilisé (Lua[27]) par l’application ne permettait pas de réaliser en temps cette tâche.</p><br/>
-N’ayant plus beaucoup de temps pour finir le mandat, il fut décidé de changer de jeu de données et de modèle afin de réaliser les tests sur les données du laboratoire. Le modèle HoHoNet avec le jeu de données Stanford2D3D fut sélectionné. Le modèle fut testé sur un échantillon de 50 images panoramiques du laboratoire LVSN puis finalement sur le jeu de données au complet, c’est-à-dire sur 2280 images panoramiques. Trois résultats pour chaque images furent produits, la segmentation sémantique, l’estimation de profondeur et celle de la position.</p>
+<p align='justify'>Par la suite, elle essaya de tester le jeu de données de Matterport3D mais la génération des masques pour chaque image ne put fonctionner. Elle rencontra quelques problèmes, essaya de les résoudre, de changer de stratégie pour finalement réaliser qu’il n’était pas possible de remplir cette tâche. Le manque de support pour Matterport3D et le langage obsolète utilisé (Lua[27]) par l’application ne permettait pas de réaliser en temps cette tâche.</p><br/>
+<p align='justify'>N’ayant plus beaucoup de temps pour finir le mandat, il fut décidé de changer de jeu de données et de modèle afin de réaliser les tests sur les données du laboratoire. Le modèle HoHoNet avec le jeu de données Stanford2D3D fut sélectionné. Le modèle fut testé sur un échantillon de 50 images panoramiques du laboratoire LVSN puis finalement sur le jeu de données au complet, c’est-à-dire sur 2280 images panoramiques. Trois résultats pour chaque images furent produits, la segmentation sémantique, l’estimation de profondeur et celle de la position.</p>
 <br/>
 
 <p align='center'>
@@ -90,7 +90,7 @@ N’ayant plus beaucoup de temps pour finir le mandat, il fut décidé de change
 
 
 ## Résultats
-Finalement l’étudiante réussit à trouver, tester et segmenter l’ensemble de données de panoramas du laboratoire de recherche LVSN. Ses résultats vont permettre de pouvoir décrire le contenu des scènes du jeu de données et comprendre l’impact de chaque élément sur l’aspect photopique et mélanopique de la lumière et éventuellement créer de meilleurs espaces de vie pour les gens qui travaillent et habitent dans le grand nord. Ultimement, le jeu de données calibré permettra d’apprendre à prédire ces mesures à partir d’une seule image.</p>
+<p align='justify'>Finalement l’étudiante réussit à trouver, tester et segmenter l’ensemble de données de panoramas du laboratoire de recherche LVSN. Ses résultats vont permettre de pouvoir décrire le contenu des scènes du jeu de données et comprendre l’impact de chaque élément sur l’aspect photopique et mélanopique de la lumière et éventuellement créer de meilleurs espaces de vie pour les gens qui travaillent et habitent dans le grand nord. Ultimement, le jeu de données calibré permettra d’apprendre à prédire ces mesures à partir d’une seule image.</p>
 <br/>
 
 <p align='center'>
