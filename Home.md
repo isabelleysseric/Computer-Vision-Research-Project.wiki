@@ -43,7 +43,7 @@
 <br/>
 
 <p align='center'>
-  <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/images/type_segmantation.png" /><br/>
+  <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/type_segmantation.png" /><br/>
   Figure – Les types de segmentation.<br/>
 </p>
 <br/>
