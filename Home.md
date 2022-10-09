@@ -38,7 +38,7 @@
 <br/>
 
 
-# Revue de litterature
+## Revue de litterature
 <p align='justify'>Plusieurs articles scientifiques et articles de blogs ont été lu dans le domaine de la vision par ordinateur et plus précisément sur la tâche de segmentation sémantique afin de mieux comprendre les attentes du projet. Pour se faire, il a été nécessaire de se renseigner sur les types de segmentation sémantique et les techniques utilisées afin d’y parvenir. La segmentation sémantique étant une tâche de prédiction dense, c’est-à-dire que l’étiquette de chaque pixel est prédite dans l’image en sortie, l’usage de l’apprentissage en profondeur fut donc nécessaire. L’architecture des réseaux de neurones en U est couramment utilisée pour ce genre de problème.</p>
 <br/>
 
@@ -50,7 +50,7 @@
 <br/>
 
 
-##  Recherche d’algorithmes
+## Recherche d’algorithmes
 <p align='justify'>Les différents réseaux de neurones pour le traitement des images ont été étudiés comme les Réseaux de Neurones Convolutifs (CNN) et ses variantes pour la segmentation, les R-CNN, Fast R-CNN, Mask R-CNN et Mesh R-CNN mais aussi les modèles Deeplab et HoHoNet.</p><br/>
 <p align='justify'>À la suite de ça, deux modèles ont été retenus : Deeplab[23] qui est actuellement l’état de l’art pour la segmentation sémantique d’instance et le modèle HoHoNet[24] qui traite également les images de panoramas 360 degrés. La force du modèle Deeplab de Google est pour ses performances au niveau de la segmentation sur les images panoramiques tandis que celle pour le modèle HoHoNet est sur l’estimation de profondeur en plus de faire la segmentation sémantique sur les images panoramiques à haute résolution.</p>
 <br/>
