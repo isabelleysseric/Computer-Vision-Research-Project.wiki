@@ -51,14 +51,21 @@ The convolutional neural network architecture consists of stacking several block
 <br/>
 <br/>
 
-* [U-Net](https://arxiv.org/abs/1505.04597): (medical field) It performs upsampling operations, so it can be thought of as an encoder (left part) followed by a decoder (right part) <br/>
-* [LeNet]()
-* [AlexNet](https://en.wikipedia.org/wiki/AlexNet): It's designed by **Alex** Krizhevsky in collaboration with Ilya Sutskever and Geoffrey Hinton. AlexNet contained eight layers: the first five were convolutional layers, some of them followed by max-pooling layers, and the last three were fully connected layers. AlexNet is considered one of the most influential papers published in computer vision, having spurred many more papers published employing CNNs and GPUs to accelerate deep learning.[0]<br/>
-* [ResNet](https://en.wikipedia.org/wiki/AlexNet#cite_note-16):  It's a **Res**idual **N**eural **N**etwork and it's the first working very deep feedforward neural network with hundreds of layers, much deeper than previous neural networks. <br/>
-* [**VGG**](https://arxiv.org/abs/1409.1556) is a Very Deep Convolutional Networks (VGGNet) for Large-Scale Image Recognition<br/>
-* [**SqueezeNet**](https://arxiv.org/abs/1602.07360): The “fire” module in SqueezeNet, consisting of a squeeze and an expand.
-* [**Inception**](https://arxiv.org/pdf/1409.4842v1.pdf) or GoogleNet is a famous ConvNet trained on Imagenet from 2015.<br/>
-* [**Xception**](https://arxiv.org/abs/1610.02357) is an extension of the Inception architecture which replaces the standard Inception modules with depthwise separable convolutions. <br/>
+* [LeNet](https://en.wikipedia.org/wiki/LeNet) (1998): is a CNN structure proposed by LeCun and it's a simple CNN.<br/>
+
+* [AlexNet](https://en.wikipedia.org/wiki/AlexNet) (2012): It's designed by **Alex** Krizhevsky in collaboration with Ilya Sutskever and Geoffrey Hinton. AlexNet contained eight layers: the first five were convolutional layers, some of them followed by max-pooling layers, and the last three were fully connected layers. AlexNet is considered one of the most influential papers published in computer vision, having spurred many more papers published employing CNNs and GPUs to accelerate deep learning.[0]<br/>
+
+* [U-Net](https://arxiv.org/abs/1505.04597) (2015): (medical field) It's a CNN that was developped for biomedial image segmentation in and its architecture was modified and extended to work with fewer training images and to yield more precise segmentations. It performs upsampling operations, so it can be thought of as an encoder (left part) followed by a decoder (right part) <br/>
+
+* [ResNet](https://en.wikipedia.org/wiki/AlexNet) (2015):  It's a **Res**idual **N**eural **N**etwork and it's the first working very deep feedforward neural network with hundreds of layers, much deeper than previous neural networks. <br/>
+
+* [**VGG**](https://arxiv.org/abs/1409.1556) (2014) is a Very Deep Convolutional Networks (VGGNet) for Large-Scale Image Recognition<br/>
+
+* [**SqueezeNet**](https://arxiv.org/abs/1602.07360) (2016): The “fire” module in SqueezeNet, consisting of a squeeze and an expand.<br/>
+
+* [**Inception**](https://arxiv.org/pdf/1409.4842v1.pdf) (2014) or GoogleNet is a famous ConvNet trained on Imagenet from 2015.<br/>
+
+* [**Xception**](https://arxiv.org/abs/1610.02357) (2016) is an extension of the Inception architecture which replaces the standard Inception modules with depthwise separable convolutions. <br/>
 
 <br/>
 <br/>
