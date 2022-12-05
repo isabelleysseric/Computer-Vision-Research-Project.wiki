@@ -49,10 +49,10 @@ The list of articles studied during the internship :
 [7] Article [*Denoising Diffusion Probabilistic Models*](https://arxiv.org/abs/2006.11239) <br/>
 [8] Article [*Instant Neural Graphics Primitives with a Multiresolution Hash Encoding*](https://nvlabs.github.io/instant-ngp/) <br/>
 [9] Article [*Scene Representation Transformer: Geometry-Free Novel View Synthesis Through*](https://arxiv.org/abs/2111.13152) <br/>
-[10] Article []()*Partial success in closing the gap between human and machine vision*, https://arxiv.org/abs/2106.07411 <br/>
-[11] Article []()*Diffusion Models Beat GANs on Image Synthesis*, https://arxiv.org/abs/2105.05233 <br/>
-[12] Article []()*Deep Unsupervised Learning using Nonequilibrium Thermodynamics*, https://arxiv.org/abs/1503.03585 <br/>
-[13] Article *Paint By Word*, https://arxiv.org/abs/2103.10951 <br/>
+[10] Article [*Partial success in closing the gap between human and machine vision*](https://arxiv.org/abs/2106.07411) <br/>
+[11] Article [*Diffusion Models Beat GANs on Image Synthesis*](https://arxiv.org/abs/2105.05233) <br/>
+[12] Article [*Deep Unsupervised Learning using Nonequilibrium Thermodynamics*](https://arxiv.org/abs/1503.03585),  <br/>
+[13] Article [*Paint By Word*](https://arxiv.org/abs/2103.10951) <br/>
 [14] Article *Dynamic Routing Between Capsules*, https://arxiv.org/abs/1710.09829 <br/>
 [15] Article *Leaning Invariances in Neural Networks*, https://arxiv.org/abs/2010.11882 <br/>
 [16] Article *Learning Transferable Visual Models From Natural Language Supervision*, https://arxiv.org/abs/2103.00020 <br/>
