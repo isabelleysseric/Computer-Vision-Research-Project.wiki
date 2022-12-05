@@ -51,6 +51,7 @@ The convolutional neural network architecture consists of stacking several block
 <br/>
 <br/>
 
+
 * [LeNet](https://en.wikipedia.org/wiki/LeNet) (1998): is a CNN structure proposed by LeCun and it's a simple CNN.<br/>
 
 * [AlexNet](https://en.wikipedia.org/wiki/AlexNet) (2012): It's designed by **Alex** Krizhevsky in collaboration with Ilya Sutskever and Geoffrey Hinton. AlexNet contained eight layers: the first five were convolutional layers, some of them followed by max-pooling layers, and the last three were fully connected layers. AlexNet is considered one of the most influential papers published in computer vision, having spurred many more papers published employing CNNs and GPUs to accelerate deep learning.[0]<br/>
@@ -66,7 +67,12 @@ The convolutional neural network architecture consists of stacking several block
 * [**Inception**](https://arxiv.org/pdf/1409.4842v1.pdf) (2015) or GoogleNet is a famous ConvNet trained on Imagenet.<br/>
 
 * [**Xception**](https://arxiv.org/abs/1610.02357) (2016) is an extension of the Inception architecture which replaces the standard Inception modules with depthwise separable convolutions. <br/>
+<br/>
 
+<p align='center'>
+  <img src="https://lmb.informatik.uni-freiburg.de/people/ronneber/u-net/u-net-architecture.png" /><br/>
+  Figure – U-Net architecture.<br/>
+</p>
 <br/>
 <br/>
 
@@ -91,12 +97,19 @@ The convolutional neural network architecture consists of stacking several block
     **Challenge 2**: Reduced location accuracy due to DCNN invariance<br/><br/>
 
   * [**Deeplab (Deeplabv2)](https://arxiv.org/abs/1412.7062)** in 2016 -> **FCN** + **Atrous Convolution** + **Atrous Spatial Pyramid Pooling (ASPP)**
-    **Challenge**: existence of objects at several scales
+    **Challenge**: existence of objects at several scales<br/>
 
-  * [**Deeplab (Deeplabv3)**](https://arxiv.org/abs/1706.05587) in 2017 -> **FCN** + **Separable Atrous Convolution** + **Deep Separable Convolution** to increase computational efficiency.
-    **Challenge**: Capture sharper object boundaries by gradually recovering spatial information.
+  * [**Deeplab (Deeplabv3)**](https://arxiv.org/abs/1706.05587) in 2017 -> **FCN** + **Separable Atrous Convolution** + **Deep Separable Convolution** to increase computational efficiency.<br/>
+    **Challenge**: Capture sharper object boundaries by gradually recovering spatial information.<br/><br/>
 
+  * [**HoHoNet**](https://arxiv.org/abs/2011.11498) (2020): It's a versatile and efficient framework for holistic understanding of an indoor 360-degree panorama using a Latent Horizontal Feature (LHFeat). On the tasks of layout estimation and semantic segmentation, HoHoNet achieves results on par with current state-of-the-art. .<br/>
 
+<br/>
+
+<p align='center'>
+  <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/modeles_deeplabv3_and_hohonet.png" /><br/>
+  Figure – U-Net architecture.<br/>
+</p>
 <br/>
 <br/>
 
