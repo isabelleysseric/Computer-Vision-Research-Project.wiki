@@ -108,7 +108,7 @@ The convolutional neural network architecture consists of stacking several block
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/modeles_deeplabv3_and_hohonet.png" /><br/>
-  Figure – U-Net architecture.<br/>
+  Figure – Deeplab & HoHoNet.<br/>
 </p>
 <br/>
 <br/>
