@@ -92,7 +92,7 @@ A Fully Convolutional Network (FCN) is a Convolutional Neural Network (CNN) with
 * **2D datatset**
   * [**COCO Detection**](https://cocodataset.org/#detection-2020)
 * **3D dataset**
-  * [**Zillow**](Zillow dataset](https://github.com/zillow/zind)[1]
+  * [**Zillow**](https://github.com/zillow/zind)[1]
 The Zillow Indoor Dataset (ZInD) provides extensive visual data that covers a real world distribution of unfurnished residential homes.
 It consists of primary 360º panoramas with annotated room layouts, windows, doors, and openings (W/D/O), merged rooms, secondary localized panoramas, and final 2D floor plans.<br/><br/>
   * [**Matterport2D**](https://niessner.github.io/Matterport/)[2] <br/>
