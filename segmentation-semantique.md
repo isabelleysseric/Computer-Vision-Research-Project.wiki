@@ -33,11 +33,11 @@
 ## Network Architectures
 
 The convolutional neural network architecture consists of stacking several blocks:<br/>
-* the convolution layer (CONV) which processes the data;<br/>
-* the pooling layer (POOL), which compresses the information by reducing the size of the intermediate image (sub-sampling);<br/>
-* the correction layer (ReLU, sigmoïde...);<br/>
-* the “fully connected” (FC) layer;<br/>
-* the loss layer (LOSS).<br/>
+* Convolution layer (CONV) which processes the data;<br/>
+* Pooling layer (POOL), which compresses the information by reducing the size of the intermediate image (sub-sampling);<br/>
+* Correction layer (ReLU, sigmoïde...);<br/>
+* Fully connected (FC) layer;<br/>
+* Loss layer (LOSS).<br/>
 
 <p align='center'>
   <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Typical_cnn_fr.png" /><br/>
