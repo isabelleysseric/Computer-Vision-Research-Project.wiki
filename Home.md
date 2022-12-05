@@ -68,7 +68,6 @@
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/dataset_matterport3d_and_coco_detection.png" /><br/>
-  <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/dataset_matterport3d_and_coco_detection.png" /><br/>
   Figure – Dataset from Matterport3D and COCO Detection.<br/>
 </p>
 <br/>
