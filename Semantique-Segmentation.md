@@ -58,7 +58,7 @@ The convolutional neural network architecture consists of stacking several block
 * [**VGG**](https://arxiv.org/abs/1409.1556) is a Very Deep Convolutional Networks (VGGNet) for Large-Scale Image Recognition<br/>
 * [**SqueezeNet**](https://arxiv.org/abs/1602.07360): The “fire” module in SqueezeNet, consisting of a squeeze and an expand.
 * [**Inception**](https://arxiv.org/pdf/1409.4842v1.pdf) or GoogleNet is a famous ConvNet trained on Imagenet from 2015.<br/>
-* [**Xception**]() is an extension of the Inception architecture which replaces the standard Inception modules with depthwise separable convolutions. <br/>
+* [**Xception**](https://arxiv.org/abs/1610.02357) is an extension of the Inception architecture which replaces the standard Inception modules with depthwise separable convolutions. <br/>
 
 <br/>
 <br/>
