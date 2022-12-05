@@ -22,10 +22,10 @@
 <br/>
 <br/>
 
-## Semantic Segmentation Type
-* Image Segmentation[]
-* Instance Segmentation[]
-* Panoptic Segmentation[]
+## Type of of Image Segmentation 
+* [Semantic Segmentation](https://paperswithcode.com/task/semantic-segmentation): It involves arranging the pixels in an image based on semantic classes. It assigns a class label to each pixel 
+* [Instance Segmentation](https://paperswithcode.com/task/instance-segmentation): It involves classifying pixels based on the instances of an object (as opposed to object classes). It detects and segments each object instance.
+* [Panoptic Segmentation](https://arxiv.org/abs/1801.00868): It involves as a combination of semantic and instance segmentation. It detects and segments each object instance while assigning a class label to each pixel.  
 <br/>
 <br/>
 
@@ -95,6 +95,7 @@ A Fully Convolutional Network (FCN) is a Convolutional Neural Network (CNN) with
   * [**Zillow**](https://github.com/zillow/zind)[1]
 The Zillow Indoor Dataset (ZInD) provides extensive visual data that covers a real world distribution of unfurnished residential homes.
 It consists of primary 360º panoramas with annotated room layouts, windows, doors, and openings (W/D/O), merged rooms, secondary localized panoramas, and final 2D floor plans.<br/><br/>
+  * [**Panoramic Video Panoptic Segmentation Dataset**](https://paperswithcode.com/dataset/panoramic-video-panoptic-segmentation-dataset)
   * [**Matterport2D**](https://niessner.github.io/Matterport/)[2] <br/>
   * [**Stanford2D3D**](https://github.com/alexsax/2D-3D-Semantics)[3] <br/>
 
