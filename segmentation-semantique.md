@@ -42,9 +42,6 @@ The convolutional neural network architecture consists of stacking several block
 <p><a href="https://commons.wikimedia.org/wiki/File:Typical_cnn_fr.png#/media/File:Typical_cnn_fr.png">
   <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Typical_cnn_fr.png" 
   alt="Typical cnn fr.png" height="197" width="640"></a><br>By Aphex34 - &lt;a class="external free" 
-  href="https://commons.wikimedia.org/wiki/File:Typical_cnn.png"&gt;https://commons.wikimedia.org/wiki/File:Typical_cnn.png&lt;/a&gt;, <a 
-  href="https://creativecommons.org/licenses/by-sa/4.0" title="Creative Commons Attribution-Share Alike 4.0">CC BY-SA 4.0</a>, <a 
-  href="https://commons.wikimedia.org/w/index.php?curid=103666956">Link
 </a></p>
 
 <p align='center'>
