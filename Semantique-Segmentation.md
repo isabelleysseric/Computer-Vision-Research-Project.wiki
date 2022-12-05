@@ -73,8 +73,7 @@ The convolutional neural network architecture consists of stacking several block
 
 ## Models
 
-* [**FCN**](https://people.eecs.berkeley.edu/~jonlong/long_shelhamer_fcn.pdf)<br/>
-A Fully Convolutional Network (FCN) is a Convolutional Neural Network (CNN) with no fully connected layers that have been replaced by convolutional layers with 1 x 1 kernel. It only performs convolution operations (and downsampling or oversampling).<br/>
+* [**FCN**](https://people.eecs.berkeley.edu/~jonlong/long_shelhamer_fcn.pdf) is a Fully Convolutional Network (FCN) is a Convolutional Neural Network (CNN) with no fully connected layers that have been replaced by convolutional layers with 1 x 1 kernel. It only performs convolution operations (and downsampling or oversampling).<br/>
 **Problem**: The problem in FCNs is that by propagating through several alternating convolution and clustering layers, the resolution of the output feature maps is undersampled and therefore direct FCN predictions are generally low resolution, resulting in relatively fuzzy object boundaries.<br/><br/>
 
 * [**Fast R-CNN**](https://arxiv.org/abs/1504.08083) is a Fast Region-based Convolutional Network method for object detection;<br/><br/>
