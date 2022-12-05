@@ -37,8 +37,14 @@ The convolutional neural network architecture consists of stacking several block
 * the pooling layer (POOL), which compresses the information by reducing the size of the intermediate image (sub-sampling);<br/>
 * the correction layer (ReLU, sigmoïde...);<br/>
 * the “fully connected” (FC) layer;<br/>
-* the loss layer (LOSS).<br/><br/>
+* the loss layer (LOSS).<br/>
 
+<p align='center'>
+  <img src="https://commons.wikimedia.org/wiki/File:Typical_cnn_fr.png?uselang=fr" /><br/>
+  Figure – Standard architecture of a convolutional network.<br/>
+</p>
+<br/>
+<br/>
 
 * U-Net: (medical field) It performs upsampling operations, so it can be thought of as an encoder (left part) followed by a decoder (right part)
 <br/>
