@@ -40,18 +40,18 @@ The list of articles studied during the internship :
 
 ## Ressources
 
-[1] Article *Hierarchical Text-Conditional Image Generation with CLIP*, https://arxiv.org/abs/2204.06125 <br/>
-[2] Article *Gauge Equivariant Convolutional Networks and the Icosahedral CNN*, https://arxiv.org/abs/1902.04615 <br/>
-[3] Article *Learning to Factorize and Relight a City*, https://arxiv.org/abs/2008.02796 <br/>
-[4] Article *Block-NeRF: Scalable Large Scene Neural View Synthesis*, https://arxiv.org/abs/2202.05263 <br/>
-[5] Article *Spatial-Temporal Transformer for Dynamic Scene Graph Generation*, https://arxiv.org/abs/2107.12309 <br/>
-[6] Article *Vision Transformer with Deformable Attention*, https://arxiv.org/abs/2201.00520 <br/>
-[7] Article *Denoising Diffusion Probabilistic Models*, https://arxiv.org/abs/2006.11239 <br/>
-[8] Article *Instant Neural Graphics Primitives with a Multiresolution Hash Encoding*, https://nvlabs.github.io/instant-ngp/ <br/>
-[9] Article *Scene Representation Transformer: Geometry-Free Novel View Synthesis Through* ..., https://arxiv.org/abs/2111.13152 <br/>
-[10] Article *Partial success in closing the gap between human and machine vision*, https://arxiv.org/abs/2106.07411 <br/>
-[11] Article *Diffusion Models Beat GANs on Image Synthesis*, https://arxiv.org/abs/2105.05233 <br/>
-[12] Article *Deep Unsupervised Learning using Nonequilibrium Thermodynamics*, https://arxiv.org/abs/1503.03585 <br/>
+[1] Article [*Hierarchical Text-Conditional Image Generation with CLIP*](https://arxiv.org/abs/2204.06125)<br/>
+[2] Article []()*Gauge Equivariant Convolutional Networks and the Icosahedral CNN*, https://arxiv.org/abs/1902.04615 <br/>
+[3] Article []()*Learning to Factorize and Relight a City*, https://arxiv.org/abs/2008.02796 <br/>
+[4] Article []()*Block-NeRF: Scalable Large Scene Neural View Synthesis*, https://arxiv.org/abs/2202.05263 <br/>
+[5] Article []()*Spatial-Temporal Transformer for Dynamic Scene Graph Generation*, https://arxiv.org/abs/2107.12309 <br/>
+[6] Article []()*Vision Transformer with Deformable Attention*, https://arxiv.org/abs/2201.00520 <br/>
+[7] Article []()*Denoising Diffusion Probabilistic Models*, https://arxiv.org/abs/2006.11239 <br/>
+[8] Article []()*Instant Neural Graphics Primitives with a Multiresolution Hash Encoding*, https://nvlabs.github.io/instant-ngp/ <br/>
+[9] Article []()*Scene Representation Transformer: Geometry-Free Novel View Synthesis Through* ..., https://arxiv.org/abs/2111.13152 <br/>
+[10] Article []()*Partial success in closing the gap between human and machine vision*, https://arxiv.org/abs/2106.07411 <br/>
+[11] Article []()*Diffusion Models Beat GANs on Image Synthesis*, https://arxiv.org/abs/2105.05233 <br/>
+[12] Article []()*Deep Unsupervised Learning using Nonequilibrium Thermodynamics*, https://arxiv.org/abs/1503.03585 <br/>
 [13] Article *Paint By Word*, https://arxiv.org/abs/2103.10951 <br/>
 [14] Article *Dynamic Routing Between Capsules*, https://arxiv.org/abs/1710.09829 <br/>
 [15] Article *Leaning Invariances in Neural Networks*, https://arxiv.org/abs/2010.11882 <br/>
