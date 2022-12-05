@@ -4,7 +4,7 @@
 &nbsp; • &nbsp;[J-F Lalonde Group](http://vision.gel.ulaval.ca/~jflalonde/students/) (Team)
 &nbsp; • &nbsp;[Algorithmic Photography](http://wcours.gel.ulaval.ca/GIF4105/index.html) (Course)
 &nbsp; • &nbsp;[Computer-Vision-Research-Project](https://github.com/isabelleysseric/Computer-Vision-Research-Project) (GitHub)
-&nbsp; • &nbsp;[Computer-Vision-Research-Project](https://github.com/isabelleysseric/Computer-Vision-Research-Project/wiki) (Wiki)
+&nbsp; • &nbsp;[Computer-Vision-Research-Project](https://github.com/isabelleysseric/Computer-Vision-Research-Project/wiki) (Wiki)<br/><br/>
 &nbsp; • &nbsp;[isabelleysseric](https://hub.docker.com/u/isabelleysseric) (Docker)
 &nbsp; • &nbsp;[isabelleysseric.com](https://isabelleysseric.com) (Portfolio)
 &nbsp; • &nbsp;[isabelle-eysseric](https://www.linkedin.com/in/isabelleysseric/) (Linkedin)
