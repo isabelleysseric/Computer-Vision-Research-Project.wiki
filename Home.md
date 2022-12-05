@@ -5,7 +5,7 @@
 <br/>
 
 
-# Stage de recherche en segmentation sémantique d'images panoramiques.
+# Research internship in semantic segmentation of panoramic images.
 <br/>
 <br/>
 
@@ -13,15 +13,14 @@
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Computer-Vision-Research-Project">Computer-Vision-Research-Project</a> (GitHub)
   &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/Computer-Vision-Research-Project/wiki">Computer-Vision-Research-Project</a> (Wiki)
-  &nbsp; • &nbsp;<a href="http://vision.gel.ulaval.ca/fr/about/index.php">LVSN</a> (Laboratoire de recherche)
-  &nbsp; • &nbsp;<a href="https://iid.ulaval.ca/">Institut intelligence et données (IID)</a> (Institut de recherche)
+  &nbsp; • &nbsp;<a href="http://vision.gel.ulaval.ca/fr/about/index.php">LVSN</a> (Research Laboratory)
+  &nbsp; • &nbsp;<a href="https://iid.ulaval.ca/">Institut intelligence et données (IID)</a> (research Institute)
   &nbsp; • &nbsp;<a href="https://sentinellenord.ulaval.ca/projets-de-recherche/design-biophilique-dans-larctique-co-creation-communautaire">Sentinelle Nord</a> (Projet)
-  &nbsp; • &nbsp;<a href="http://vision.gel.ulaval.ca/~jflalonde/students/">Groupe J-F Lalonde</a> (Equipe)
-  &nbsp; • &nbsp;<a href="https://iid-ulaval.slack.com/archives/C0141TJKPH7">iid-ulaval</a> (Slack)
-  &nbsp; • &nbsp;<a href="http://wcours.gel.ulaval.ca/GIF4105/index.html">Photographie Algorithmique</a> (Cours)<br/><br/>
+  &nbsp; • &nbsp;<a href="http://vision.gel.ulaval.ca/~jflalonde/students/">J-F Lalonde Group</a> (Team)
+  &nbsp; • &nbsp;<a href="http://wcours.gel.ulaval.ca/GIF4105/index.html">Algorithmic Photography</a> (Course)<br/><br/>
   <a href="https://github.com/isabelleysseric">isabelleysseric</a> (GitHub)
   &nbsp; • &nbsp;<a href="https://isabelleysseric.com/">isabelleysseric.com</a> (Portfolio)
-  &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelle-eysseric/">isabelle-eysseric</a> (LinkedIn)<br/>
+  &nbsp; • &nbsp;<a href="https://www.linkedin.com/in/isabelleysseric/">isabelleysseric</a> (LinkedIn)<br/>
 </p>
 <br/>
 <br/>
@@ -33,69 +32,69 @@
 
 
 ## Introduction
-<p align='justify'>Les travaux de recherche de l’étudiant gradué consistait à capturer le plus d’information durant la prise de photos panoramiques afin d’entraîner un modèle à détecter l’information manquante.</p>
+<p align='justify'>The graduate student's research work consisted of capturing as much information as possible while taking panoramic photos in order to train a model to detect the missing information.</p>
 <br/>
 <br/>
 
 
-## Revue de litterature
-<p align='justify'>Plusieurs articles scientifiques et articles de blogs ont été lu dans le domaine de la vision par ordinateur et plus précisément sur la tâche de segmentation sémantique afin de mieux comprendre les attentes du projet. Pour se faire, il a été nécessaire de se renseigner sur les types de segmentation sémantique et les techniques utilisées afin d’y parvenir. La segmentation sémantique étant une tâche de prédiction dense, c’est-à-dire que l’étiquette de chaque pixel est prédite dans l’image en sortie, l’usage de l’apprentissage en profondeur fut donc nécessaire. L’architecture des réseaux de neurones en U est couramment utilisée pour ce genre de problème.</p>
+## Literature review
+<p align='justify'>Several scientific articles and blog articles have been read in the field of computer vision and more specifically on the semantic segmentation task in order to better understand the expectations of the project. To do this, it was necessary to learn about the types of semantic segmentation and the techniques used to achieve it. Semantic segmentation being a dense prediction task, i.e. the label of each pixel is predicted in the output image, the use of deep learning was therefore necessary. The architecture of U-shaped neural networks is commonly used for this kind of problem.</p>
 <br/>
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/type_segmantation.png" /><br/>
-  Figure – Les types de segmentation.<br/>
+  Figure – Types of segmentation.<br/>
 </p>
 <br/>
 <br/>
 
 
-## Recherche d’algorithmes
-<p align='justify'>Les différents réseaux de neurones pour le traitement des images ont été étudiés comme les Réseaux de Neurones Convolutifs (CNN) et ses variantes pour la segmentation, les R-CNN, Fast R-CNN, Mask R-CNN et Mesh R-CNN mais aussi les modèles Deeplab et HoHoNet.</p><br/>
-<p align='justify'>À la suite de ça, deux modèles ont été retenus : Deeplab[23] qui est actuellement l’état de l’art pour la segmentation sémantique d’instance et le modèle HoHoNet[24] qui traite également les images de panoramas 360 degrés. La force du modèle Deeplab de Google est pour ses performances au niveau de la segmentation sur les images panoramiques tandis que celle pour le modèle HoHoNet est sur l’estimation de profondeur en plus de faire la segmentation sémantique sur les images panoramiques à haute résolution.</p>
+## Research algorithms
+<p align='justify'>The different neural networks for image processing have been studied such as Convolutional Neural Networks (CNN) and its variants for segmentation, R-CNN, Fast R-CNN, Mask R-CNN and Mesh R-CNN but also the Deeplab and HoHoNet models.</p><br/>
+<p align='justify'>As a result, two models were retained: Deeplab[23] which is currently the state of the art for semantic instance segmentation and the HoHoNet[24] model which also processes 360 degree panorama images. The strength of Google's Deeplab model is for its performance in segmentation on panoramic images while that for the HoHoNet model is in depth estimation in addition to semantic segmentation on high-resolution panoramic images.</p>
 <br/>
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/architechture_reseau_segmantation.png" /><br/>
-  Figure – Architecture d’un réseau pour la segmentation sémantique.<br/>
+  Figure – Architecture of a network for semantic segmentation.<br/>
 </p>
 <br/>
 <br/>
 
 
-## Collecter des données
-<p align='justify'>Pour commencer, le jeu de données de COCO Détection[25] fut téléchargé afin de tester le modèle Deeplab puis éventuellement celui de Matterport3D. Pour se faire, il a fallu se connecter au serveur du laboratoire et télécharger localement les données nécessaires à la tâche de segmentation puisque le jeu de données au complet était bien trop gros (1 TB). Le jeu de données de Stanford2D3D[26] est celui utilisé par le modèle HoHoNet. Éventuellement les données panoramiques du laboratoire LVSN ont été téléchargées afin de produire les résultats de segmentation et d’estimation de profondeur et de position.</p>
+## Collect data
+<p align='justify'>To begin with, the COCO Detection[25] dataset was downloaded in order to test the Deeplab model and then possibly that of Matterport3D. To do this, it was necessary to connect to the laboratory server and locally download the data necessary for the segmentation task since the entire dataset was far too large (1 TB). The Stanford2D3D[26] dataset is the one used by the HoHoNet model. Eventually the panoramic data from the LVSN laboratory were downloaded in order to produce the results of segmentation and estimation of depth and position.</p>
 <br/>
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/dataset_matterport3d_and_coco_detection.png" /><br/>
-  Figure – Jeu de données de Matterport3D et COCO Détection.<br/>
+  Figure – Dataset from Matterport3D and COCO Detection.<br/>
 </p>
 <br/>
 <br/>
 
 
-## Tester des algorithmes
-<p align='justify'>Tout d’abord, l’étudiante testa le modèle Deeplab de Pytorch sur quelques images, puis sur le jeu de données COCO Détection. Pour se faire elle dû installer l’application de COCO afin de pouvoir lire les images avec leur annotations et les manipuler.</p><br/>
-<p align='justify'>Par la suite, elle essaya de tester le jeu de données de Matterport3D mais la génération des masques pour chaque image ne put fonctionner. Elle rencontra quelques problèmes, essaya de les résoudre, de changer de stratégie pour finalement réaliser qu’il n’était pas possible de remplir cette tâche. Le manque de support pour Matterport3D et le langage obsolète utilisé (Lua[27]) par l’application ne permettait pas de réaliser en temps cette tâche.</p><br/>
-<p align='justify'>N’ayant plus beaucoup de temps pour finir le mandat, il fut décidé de changer de jeu de données et de modèle afin de réaliser les tests sur les données du laboratoire. Le modèle HoHoNet avec le jeu de données Stanford2D3D fut sélectionné. Le modèle fut testé sur un échantillon de 50 images panoramiques du laboratoire LVSN puis finalement sur le jeu de données au complet, c’est-à-dire sur 2280 images panoramiques. Trois résultats pour chaque images furent produits, la segmentation sémantique, l’estimation de profondeur et celle de la position.</p>
+## Testing algorithms
+<p align='First, the student tested the Pytorch Deeplab model on a few images, then on the COCO Detection dataset. To do this, she had to install the COCO application in order to be able to read the images with their annotations and manipulate them.</p><br/>
+<p align='justify'>Afterwards, she tried to test the Matterport3D dataset but the generation of the masks for each image could not work. She encountered some problems, tried to solve them, to change strategy to finally realize that it was not possible to complete this task. The lack of support for Matterport3D and the obsolete language used (Lua[27]) by the application did not allow this task to be completed in time.</p><br/>
+<p align='justify'>Not having much time to complete the mandate, it was decided to change the dataset and model in order to perform the tests on the laboratory data. The HoHoNet model with the Stanford2D3D dataset was selected. The model was tested on a sample of 50 panoramic images from the LVSN laboratory and then finally on the entire dataset, i.e. on 2280 panoramic images. Three results for each image were produced, semantic segmentation, depth estimation and position estimation.</p>
 <br/>
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/modeles_deeplabv3_and_hohonet.png" /><br/>
-  Figure – Les modèles DeeplabV3 de Pytorch et HoHoNet.<br/>
+  Figure – DeeplabV3 models from Pytorch and HoHoNet.<br/>
 </p>
 <br/>
 <br/>
 
 
-## Résultats
-<p align='justify'>Finalement il a été possible de trouver, tester et segmenter l’ensemble de données de panoramas du laboratoire de recherche LVSN. Ces résultats vont permettre de pouvoir décrire le contenu des scènes du jeu de données et de comprendre l’impact de chaque élément sur l’aspect photopique et mélanopique de la lumière et éventuellement créer de meilleurs espaces de vie pour les gens qui travaillent et habitent dans le grand nord. Ultimement, le jeu de données calibré permettra d’apprendre à prédire ces mesures à partir d’une seule image.</p>
+## Results
+<p align='justify'>Finally it was possible to find, test and segment the LVSN research lab panorama dataset. These results will make it possible to be able to describe the content of the scenes in the dataset and to understand the impact of each element on the photopic and melanopic aspect of light and possibly create better living spaces for people who work and live in them. the big North. Ultimately, the calibrated dataset will allow learning to predict these measurements from a single image.</p>
 <br/>
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/image_originale_avec_trois_resultats.png" /><br/>
-  Figure – Image originale avec les trois résultats.<br/>
+  Figure – Original image with all three results.<br/>
 </p>
 <br/>
 <br/>
