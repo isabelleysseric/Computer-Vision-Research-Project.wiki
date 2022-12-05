@@ -52,11 +52,13 @@ The convolutional neural network architecture consists of stacking several block
 <br/>
 
 * [U-Net](https://arxiv.org/abs/1505.04597): (medical field) It performs upsampling operations, so it can be thought of as an encoder (left part) followed by a decoder (right part) <br/>
-* AlexNet <br/>
-* ResNet <br/>
-* VGG <br/>
-* Inception <br/>
-* Aligned Xception <br/>
+* [LeNet]()
+* [AlexNet](https://en.wikipedia.org/wiki/AlexNet): It's designed by **Alex** Krizhevsky in collaboration with Ilya Sutskever and Geoffrey Hinton. AlexNet contained eight layers: the first five were convolutional layers, some of them followed by max-pooling layers, and the last three were fully connected layers. AlexNet is considered one of the most influential papers published in computer vision, having spurred many more papers published employing CNNs and GPUs to accelerate deep learning.[0]<br/>
+* [ResNet](https://en.wikipedia.org/wiki/AlexNet#cite_note-16):  It's a **Res**idual **N**eural **N**etwork and it's the first working very deep feedforward neural network with hundreds of layers, much deeper than previous neural networks. <br/>
+* [**VGG**](https://arxiv.org/abs/1409.1556) is a Very Deep Convolutional Networks (VGGNet) for Large-Scale Image Recognition<br/>
+* [**SqueezeNet**](https://arxiv.org/abs/1602.07360): The “fire” module in SqueezeNet, consisting of a squeeze and an expand.
+* [**Inception**](https://arxiv.org/pdf/1409.4842v1.pdf) or GoogleNet is a famous ConvNet trained on Imagenet from 2015.<br/>
+* [**Xception**]() is an extension of the Inception architecture which replaces the standard Inception modules with depthwise separable convolutions. <br/>
 
 <br/>
 <br/>
@@ -118,6 +120,8 @@ It consists of primary 360º panoramas with annotated room layouts, windows, doo
 [2] Article [*Matterport3D: Learning from RGB-D Data in Indoor Environments*](https://arxiv.org/abs/1709.06158) from International Conference on 3D Vision (3DV 2017) and the [Mattrport3D dataset](https://niessner.github.io/Matterport/).<br/>
 [3] Website for the information and [Stanford 2D3D dataset](https://github.com/alexsax/2D-3D-Semantics)<br/>
 [4] Article [Semantic Segmentation — Popular Architectures](https://towardsdatascience.com/semantic-segmentation-popular-architectures-dff0a75f39d0) writes by Priya Dwivedi on [Towards Data Science](https://towardsdatascience.com/?source=post_page-----dff0a75f39d0--------------------------------)<br/>
+[0] Article from Wikipedia on [*AlexNet*](https://en.wikipedia.org/wiki/AlexNet)<br/>
+[00] Article from Wikipedia on [*Residual Neural Network*](https://en.wikipedia.org/wiki/Residual_neural_network)<br/>
 <br/> 
 <br/>
 
