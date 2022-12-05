@@ -25,7 +25,12 @@
 ## Type of of Image Segmentation 
 * [Semantic Segmentation](https://paperswithcode.com/task/semantic-segmentation): It involves arranging the pixels in an image based on semantic classes. It assigns a class label to each pixel 
 * [Instance Segmentation](https://paperswithcode.com/task/instance-segmentation): It involves classifying pixels based on the instances of an object (as opposed to object classes). It detects and segments each object instance.
-* [Panoptic Segmentation](https://arxiv.org/abs/1801.00868): It involves as a combination of semantic and instance segmentation. It detects and segments each object instance while assigning a class label to each pixel.  
+* [Panoptic Segmentation](https://arxiv.org/abs/1801.00868): It involves as a combination of semantic and instance segmentation. It detects and segments each object instance while assigning a class label to each pixel.<br/>
+
+<p align='center'>
+  <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/type_segmantation.png" /><br/>
+  Figure – Types of segmentation.<br/>
+</p>
 <br/>
 <br/>
 
