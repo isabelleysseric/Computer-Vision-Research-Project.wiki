@@ -39,11 +39,6 @@ The convolutional neural network architecture consists of stacking several block
 * the “fully connected” (FC) layer;<br/>
 * the loss layer (LOSS).<br/>
 
-<p><a href="https://commons.wikimedia.org/wiki/File:Typical_cnn_fr.png#/media/File:Typical_cnn_fr.png">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Typical_cnn_fr.png" 
-  alt="Typical cnn fr.png" height="197" width="640"></a><br/>
-</a></p>
-
 <p align='center'>
   <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Typical_cnn_fr.png" /><br/>
   Figure – Standard architecture of a convolutional network.<br/>
