@@ -120,17 +120,3 @@ It consists of primary 360º panoramas with annotated room layouts, windows, doo
 <br/>
 <br/>
 
-
-## Instructions
-<br/>
-<br/>
-
-
-## Depannage
-<br/>
-<br/>
-
-
-<br/>
-<br/>
-
