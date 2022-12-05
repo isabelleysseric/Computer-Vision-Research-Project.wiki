@@ -127,7 +127,7 @@ It consists of primary 360º panoramas with annotated room layouts, windows, doo
 [3] Website for the information and [Stanford 2D3D dataset](https://github.com/alexsax/2D-3D-Semantics)<br/>
 [4] Article [Semantic Segmentation — Popular Architectures](https://towardsdatascience.com/semantic-segmentation-popular-architectures-dff0a75f39d0) writes by Priya Dwivedi on [Towards Data Science](https://towardsdatascience.com/?source=post_page-----dff0a75f39d0--------------------------------)<br/>
 [0] Article from Wikipedia on [*AlexNet*](https://en.wikipedia.org/wiki/AlexNet)<br/>
-[00] Article from Wikipedia on [*Residual Neural Network*](https://en.wikipedia.org/wiki/Residual_neural_network)<br/>
+[00] Article from Wikipedia on [*ResNet*](https://en.wikipedia.org/wiki/Residual_neural_network) architecture<br/>
 <br/> 
 <br/>
 
