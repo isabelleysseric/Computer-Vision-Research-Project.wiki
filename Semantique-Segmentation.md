@@ -104,12 +104,12 @@ The convolutional neural network architecture consists of stacking several block
 ## Datasets
 * **2D datatset**
   * [**COCO Detection dataset**](https://cocodataset.org/#detection-2020)
-* **3D dataset**
+* **3D dataset for panoramic images**
   * [**Zillow dataset**](https://github.com/zillow/zind)[1]
 The Zillow Indoor Dataset (ZInD) provides extensive visual data that covers a real world distribution of unfurnished residential homes.
 It consists of primary 360º panoramas with annotated room layouts, windows, doors, and openings (W/D/O), merged rooms, secondary localized panoramas, and final 2D floor plans.<br/><br/>
   * [**Panoramic Video Panoptic Segmentation Dataset**](https://paperswithcode.com/dataset/panoramic-video-panoptic-segmentation-dataset)
-  * [**Matterport2D dataset**](https://niessner.github.io/Matterport/)[2] <br/>
+  * [**Matterport3D dataset**](https://niessner.github.io/Matterport/)[2] <br/>
   * [**Stanford2D3D dataset**](https://github.com/alexsax/2D-3D-Semantics)[3] <br/>
 
 
