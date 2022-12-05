@@ -69,9 +69,9 @@ A Fully Convolutional Network (FCN) is a Convolutional Neural Network (CNN) with
 
 * [**Mask R-CNN**](https://arxiv.org/abs/1703.06870): it's **Faster R-CNN** + **FCN**. It's a high-quality segmentation mask for each instance;<br/><br/>
 
-* [**Mesh R-CNN**] it's a **Mask R-CNN** + **Mesh**. It'a augments Mask R-CNN with a mesh prediction branch that outputs meshes
+* [**Mesh R-CNN**] it's a **Mask R-CNN** + **Mesh**. It'a augments Mask R-CNN with a mesh prediction branch that outputs meshes.
 
-* [**DeepLab**](https://arxiv.org/pdf/1412.7062.pdf): FCN + Convolution atreuse pour le sur-échantillonnage.<br/><br/>
+* [**DeepLab**](https://arxiv.org/pdf/1412.7062.pdf): **FCN** + **Convolution atreuse** pour le sur-échantillonnage.<br/><br/>
 
   * **Deeplab (Deeplabv1)** -> **FCN** + **Convolution atreuse** <br/>
     **Challenge 1**: Reduced Feature Resolution<br/>
@@ -90,13 +90,13 @@ A Fully Convolutional Network (FCN) is a Convolutional Neural Network (CNN) with
 
 ## Datasets
 * **2D datatset**
-  * **COCO Detection**[]
-* **3D dataset
-  * **Zillow**[1]
+  * [**COCO Detection**](https://cocodataset.org/#detection-2020)
+* **3D dataset**
+  * [**Zillow**](Zillow dataset](https://github.com/zillow/zind)[1]
 The Zillow Indoor Dataset (ZInD) provides extensive visual data that covers a real world distribution of unfurnished residential homes.
 It consists of primary 360º panoramas with annotated room layouts, windows, doors, and openings (W/D/O), merged rooms, secondary localized panoramas, and final 2D floor plans.<br/><br/>
-  * **Matterport2D**[2] <br/>
-  * **Stanford2D3D**[]<br/>
+  * [**Matterport2D**](https://niessner.github.io/Matterport/)[2] <br/>
+  * [**Stanford2D3D**](https://github.com/alexsax/2D-3D-Semantics)[3] <br/>
 
 <br/>
 <br/>
@@ -109,8 +109,9 @@ It consists of primary 360º panoramas with annotated room layouts, windows, doo
 ## Ressources
 [1] Article [*Zillow Indoor Dataset: Annotated Floor Plans With 360o Panoramas and 3D Room Layouts*](https://openaccess.thecvf.com/content/CVPR2021/papers/Cruz_Zillow_Indoor_Dataset_Annotated_Floor_Plans_With_360deg_Panoramas_and_CVPR_2021_paper.pdf) from the IEEE Conference on Computer Vision and Pattern Recognition (CVPR 2021) and the [Zillow dataset](https://github.com/zillow/zind).<br/>
 [2] Article [*Matterport3D: Learning from RGB-D Data in Indoor Environments*](https://arxiv.org/abs/1709.06158) from International Conference on 3D Vision (3DV 2017) and the [Mattrport3D dataset](https://niessner.github.io/Matterport/).<br/>
-[3] Article [Semantic Segmentation — Popular Architectures](https://towardsdatascience.com/semantic-segmentation-popular-architectures-dff0a75f39d0) writes by Priya Dwivedi on [Towards Data Science](https://towardsdatascience.com/?source=post_page-----dff0a75f39d0--------------------------------)<br/>
-<br/>
+[3] Website for the information and [Stanford 2D3D dataset](https://github.com/alexsax/2D-3D-Semantics)<br/>
+[4] Article [Semantic Segmentation — Popular Architectures](https://towardsdatascience.com/semantic-segmentation-popular-architectures-dff0a75f39d0) writes by Priya Dwivedi on [Towards Data Science](https://towardsdatascience.com/?source=post_page-----dff0a75f39d0--------------------------------)<br/>
+<br/> 
 <br/>
 
 
