@@ -17,10 +17,37 @@
 <br/>
 
 
-## Repertoires Github
+## Introduction
+<p align='justify'>Semantic segmentation or image segmentation consists in classifying each pixel of the image according to the category to which it belongs.</p>
 <br/>
 <br/>
 
+## Semantic Segmentation Type
+* Image Segmentation[]
+* Instance Segmentation[]
+* Panoptic Segmentation[]
+<br/>
+<br/>
+
+
+## Models
+* [FCN](http://deeplearning.net/tutorial/fcn_2D_segm.html)
+* [Mask RCNN](https://arxiv.org/abs/1703.06870)
+* [Faster RCNN](https://arxiv.org/abs/1506.01497)
+<br/>
+<br/>
+
+
+## Datasets
+* 2D
+  * COCO Detection[]
+* 3D
+  * Zillow[]
+  * Matterport2D[]
+  * Stanford2D3D[]
+
+<br/>
+<br/>
 
 ## Supports
 <br/>
@@ -28,6 +55,9 @@
 
 
 ## Ressources
+[1] Article [*Zillow Indoor Dataset: Annotated Floor Plans With 360o Panoramas and 3D Room Layouts*](https://openaccess.thecvf.com/content/CVPR2021/papers/Cruz_Zillow_Indoor_Dataset_Annotated_Floor_Plans_With_360deg_Panoramas_and_CVPR_2021_paper.pdf) from the IEEE Conference on Computer Vision and Pattern Recognition (CVPR 2021) and the [Zillow dataset](https://github.com/zillow/zind).<br/>
+[2] Article [*Matterport3D: Learning from RGB-D Data in Indoor Environments*](https://arxiv.org/abs/1709.06158) from International Conference on 3D Vision (3DV 2017) and the [Mattrport3D dataset](https://niessner.github.io/Matterport/).
+[3] <br/>
 <br/>
 <br/>
 
