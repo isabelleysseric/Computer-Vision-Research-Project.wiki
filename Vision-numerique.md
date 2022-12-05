@@ -19,6 +19,23 @@
 
 ## Articles
 
+La liste des articles étudiés durant le stage :
+• 13 mai : Hierarchical Text-Conditional Image Generation with CLIP Latents[1]
+• 20 mai : Gauge Equivariant Convolutional Networks and the Icosahedral CNN [1]
+• 27 mai : Learning to Factorize and Relight a City[3]
+• 03 juin : Block-NeRF : Scalable Large Scene Neural View Synthesis[4]
+• 10 juin : Spatial-Temporal Transformer for Dynamic Scene Graph Generation[5]
+• 17 juin : Vision Transformer with Deformable Attention[6]
+• 24 juin : Denoising Diffusion Probabilistic Models[7]
+• 01 juillet : Instant Neural Graphics Primitives with a Multiresolution Hash Encoding [8]
+• 08 juillet : Scene Representation Transformer : Geometry-Free Novel View Synthesis Through...[9]
+• 15 juillet : Partial success in closing the gap between human and machine vision[10]
+• 22 juillet : Diffusion Models Beat GANs on Image Synthesis[11]
+• 29 juillet : Deep Unsupervised Learning using Nonequilibrium Thermodynamics[12]
+• 05 aout : Paint By Word[14]
+• 12 aout : Dynamic Routing Between Capsules[15]
+• 19 aout : Leaning Invariances in Neural Networks[16]
+• 26 aout : Learning Transferable Visual Models From Natural Language Supervision[17]
 
 ## Ressources
 
