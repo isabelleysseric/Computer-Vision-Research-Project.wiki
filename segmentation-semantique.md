@@ -33,10 +33,10 @@
 ## Network Architectures
 
 The convolutional neural network architecture consists of stacking several blocks:<br/>
-* Convolution layer (CONV) which processes the data;<br/>
-* Pooling layer (POOL), which compresses the information by reducing the size of the intermediate image (sub-sampling);<br/>
-* Correction layer (ReLU, sigmoïde...);<br/>
-* Fully connected (FC) layer;<br/>
+* Convolution layer (CONV) which processes the data and it used to extract the various features from the input images with kernel (filter);<br/>
+* Pooling layer (POOL), which compresses the information by reducing the size of the of the convolved feature map (sub-sampling);<br/>
+* Dropout layer (ReLU, Sigmoïde, TanH, Softmax) it served to cancel the contribution of certain neurons;<br/>
+* Fully connected (FC) layer is the last few layers and it used to connect the neurons between two different layers;<br/>
 * Loss layer (LOSS).<br/>
 
 <p align='center'>
@@ -46,21 +46,44 @@ The convolutional neural network architecture consists of stacking several block
 <br/>
 <br/>
 
-* U-Net: (medical field) It performs upsampling operations, so it can be thought of as an encoder (left part) followed by a decoder (right part)
+* [U-Net](https://arxiv.org/abs/1505.04597): (medical field) It performs upsampling operations, so it can be thought of as an encoder (left part) followed by a decoder (right part) <br/>
+* AlexNet <br/>
+* ResNet <br/>
+* VGG <br/>
+* Inception <br/>
+* Aligned Xception <br/>
+
 <br/>
 <br/>
 
 
 ## Models
 
-* [FCN](http://deeplearning.net/tutorial/fcn_2D_segm.html)<br/>
+* [FCN](https://people.eecs.berkeley.edu/~jonlong/long_shelhamer_fcn.pdf)<br/>
 A Fully Convolutional Network (FCN) is a Convolutional Neural Network (CNN) with no fully connected layers that have been replaced by convolutional layers with 1 x 1 kernel. It only performs convolution operations (and downsampling or oversampling).<br/>
-*Problem*: The problem in FCNs is that by propagating through several alternating convolution and clustering layers, the resolution of the output feature maps is undersampled and therefore direct FCN predictions are generally low resolution, resulting in relatively fuzzy object boundaries.
+*Problem*: The problem in FCNs is that by propagating through several alternating convolution and clustering layers, the resolution of the output feature maps is undersampled and therefore direct FCN predictions are generally low resolution, resulting in relatively fuzzy object boundaries.<br/><br/>
 
-* [Mask RCNN](https://arxiv.org/abs/1703.06870)<br/>
+* [Fast R-CNN](https://arxiv.org/abs/1504.08083) is a Fast Region-based Convolutional Network method for object detection;<br/><br/>
+
+* [Faster R-CNN](https://arxiv.org/abs/1506.01497) is an RPN is a fully convolutional network that simultaneously predicts object bounds and objectness scores at each position for Real-Time Object Detection;<br/><br/>
+
+* [Mask R-CNN](https://arxiv.org/abs/1703.06870): it's Faster R-CNN + FCN. It's a high-quality segmentation mask for each instance;<br/><br/>
+
+* [Mesh R-CNN] it's a Mask R-CNN + Mesh. It'a augments Mask R-CNN with a mesh prediction branch that outputs meshes
+
+* [DeepLab](https://arxiv.org/pdf/1412.7062.pdf): FCN + Convolution atreuse pour le sur-échantillonnage.<br/><br/>
+
+  * *Deeplab (Deeplabv1)* -> FCN + Convolution atreuse <br/>
+    Challenge 1: Reduced Feature Resolution<br/>
+    Challenge 2: Reduced location accuracy due to DCNN invariance<br/><br/>
+
+  * *Deeplab (Deeplabv2)* -> FCN + Atrous Convolution + Atrous Spatial Pyramid Pooling (ASPP)
+    Challenge: existence of objects at several scales
+
+  * *Deeplab (Deeplabv3)* -> FCN + Separable Atrous Convolution + Deep Separable Convolution to increase computational efficiency.
+    Challenge: Capture sharper object boundaries by gradually recovering spatial information.
 
 
-* [Faster RCNN](https://arxiv.org/abs/1506.01497)<br/>
 <br/>
 <br/>
 
@@ -69,9 +92,11 @@ A Fully Convolutional Network (FCN) is a Convolutional Neural Network (CNN) with
 * 2D
   * COCO Detection[]
 * 3D
-  * Zillow[]
-  * Matterport2D[]
-  * Stanford2D3D[]
+  * Zillow[1]
+The Zillow Indoor Dataset (ZInD) provides extensive visual data that covers a real world distribution of unfurnished residential homes.
+It consists of primary 360º panoramas with annotated room layouts, windows, doors, and openings (W/D/O), merged rooms, secondary localized panoramas, and final 2D floor plans.<br/><br/>
+  * Matterport2D[2] <br/>
+  * Stanford2D3D[]<br/>
 
 <br/>
 <br/>
@@ -84,7 +109,7 @@ A Fully Convolutional Network (FCN) is a Convolutional Neural Network (CNN) with
 ## Ressources
 [1] Article [*Zillow Indoor Dataset: Annotated Floor Plans With 360o Panoramas and 3D Room Layouts*](https://openaccess.thecvf.com/content/CVPR2021/papers/Cruz_Zillow_Indoor_Dataset_Annotated_Floor_Plans_With_360deg_Panoramas_and_CVPR_2021_paper.pdf) from the IEEE Conference on Computer Vision and Pattern Recognition (CVPR 2021) and the [Zillow dataset](https://github.com/zillow/zind).<br/>
 [2] Article [*Matterport3D: Learning from RGB-D Data in Indoor Environments*](https://arxiv.org/abs/1709.06158) from International Conference on 3D Vision (3DV 2017) and the [Mattrport3D dataset](https://niessner.github.io/Matterport/).<br/>
-[3] <br/>
+[3] Article [Semantic Segmentation — Popular Architectures](https://towardsdatascience.com/semantic-segmentation-popular-architectures-dff0a75f39d0) writes by Priya Dwivedi on [Towards Data Science](https://towardsdatascience.com/?source=post_page-----dff0a75f39d0--------------------------------)<br/>
 <br/>
 <br/>
 
