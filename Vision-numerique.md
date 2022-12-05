@@ -53,9 +53,9 @@ The list of articles studied during the internship :
 [11] Article [*Diffusion Models Beat GANs on Image Synthesis*](https://arxiv.org/abs/2105.05233) <br/>
 [12] Article [*Deep Unsupervised Learning using Nonequilibrium Thermodynamics*](https://arxiv.org/abs/1503.03585),  <br/>
 [13] Article [*Paint By Word*](https://arxiv.org/abs/2103.10951) <br/>
-[14] Article *Dynamic Routing Between Capsules*, https://arxiv.org/abs/1710.09829 <br/>
-[15] Article *Leaning Invariances in Neural Networks*, https://arxiv.org/abs/2010.11882 <br/>
-[16] Article *Learning Transferable Visual Models From Natural Language Supervision*, https://arxiv.org/abs/2103.00020 <br/>
+[14] Article [*Dynamic Routing Between Capsules*](https://arxiv.org/abs/1710.09829)  <br/>
+[15] Article [*Leaning Invariances in Neural Networks*](https://arxiv.org/abs/2010.11882)  <br/>
+[16] Article [*Learning Transferable Visual Models From Natural Language Supervision*](https://arxiv.org/abs/2103.00020)  <br/>
 <br/><br/>
 
 
