@@ -45,9 +45,7 @@ The convolutional neural network architecture consists of stacking several block
 </a></p>
 
 <p align='center'>
-  <img src="https://commons.wikimedia.org/wiki/File:Typical_cnn_fr.png#/media/File:Typical_cnn_fr.png" /><br/>
-  <a href="https://commons.wikimedia.org/wiki/File:Typical_cnn_fr.png#/media/File:Typical_cnn_fr.png">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Typical_cnn_fr.png" <br/>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/5/5b/Typical_cnn_fr.png" /><br/>
   Figure – Standard architecture of a convolutional network.<br/>
 </p>
 <br/>
