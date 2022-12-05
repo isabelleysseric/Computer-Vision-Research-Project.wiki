@@ -98,10 +98,11 @@ It consists of primary 360º panoramas with annotated room layouts, windows, doo
   * [**Matterport2D**](https://niessner.github.io/Matterport/)[2] <br/>
   * [**Stanford2D3D**](https://github.com/alexsax/2D-3D-Semantics)[3] <br/>
 
-<br/>
-<br/>
 
-## Supports
+<p align='center'>
+  <img src="https://raw.githubusercontent.com/alexsax/2D-3D-Semantics/master/assets/figure_1.jpg" /><br/>
+  Figure – Stanford 2D3D dataset.<br/>
+</p>
 <br/>
 <br/>
 
