@@ -73,15 +73,15 @@ A Fully Convolutional Network (FCN) is a Convolutional Neural Network (CNN) with
 
 * [**DeepLab**](https://arxiv.org/pdf/1412.7062.pdf): FCN + Convolution atreuse pour le sur-échantillonnage.<br/><br/>
 
-  * **Deeplab (Deeplabv1)** -> FCN + Convolution atreuse <br/>
-    Challenge 1: Reduced Feature Resolution<br/>
-    Challenge 2: Reduced location accuracy due to DCNN invariance<br/><br/>
+  * **Deeplab (Deeplabv1)** -> **FCN** + **Convolution atreuse** <br/>
+    **Challenge 1**: Reduced Feature Resolution<br/>
+    **Challenge 2**: Reduced location accuracy due to DCNN invariance<br/><br/>
 
-  * **Deeplab (Deeplabv2)** -> FCN + Atrous Convolution + Atrous Spatial Pyramid Pooling (ASPP)
-    Challenge: existence of objects at several scales
+  * **Deeplab (Deeplabv2)** -> **FCN** + **Atrous Convolution** + **Atrous Spatial Pyramid Pooling (ASPP)**
+    **Challenge**: existence of objects at several scales
 
-  * **Deeplab (Deeplabv3)** -> FCN + Separable Atrous Convolution + Deep Separable Convolution to increase computational efficiency.
-    Challenge: Capture sharper object boundaries by gradually recovering spatial information.
+  * **Deeplab (Deeplabv3)** -> **FCN** + **Separable Atrous Convolution** + **Deep Separable Convolution** to increase computational efficiency.
+    **Challenge**: Capture sharper object boundaries by gradually recovering spatial information.
 
 
 <br/>
