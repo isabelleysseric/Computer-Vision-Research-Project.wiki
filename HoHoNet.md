@@ -29,7 +29,7 @@
 <br/>
 
 
-## Stanford2D3D dataset
+## Dataset
 <p align='justify'>Stanford2D3D dataset is Large-Scale Indoor Spaces 3D dataset.[2]</p>
 <br/>
 <br/>
