@@ -41,8 +41,3 @@
 <br/>
 <br/>
 
-
-## Depannage
-<br/>
-<br/>
-
