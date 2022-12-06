@@ -57,7 +57,3 @@ The list of articles studied during the internship :
 [15] Article [*Leaning Invariances in Neural Networks*](https://arxiv.org/abs/2010.11882)  <br/>
 [16] Article [*Learning Transferable Visual Models From Natural Language Supervision*](https://arxiv.org/abs/2103.00020)  <br/>
 <br/><br/>
-
-
-## Depannage
-<br/><br/>
