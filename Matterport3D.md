@@ -17,14 +17,10 @@
 <br/>
 
 
-## Repertoires Github
+## Introduction
 <br/>
 <br/>
 
-
-## Supports
-<br/>
-<br/>
 
 
 ## Ressources
@@ -32,21 +28,7 @@
 <br/>
 
 
-## Tutoriels
-<br/>
-<br/>
-
-
-## Instructions
-<br/>
-<br/>
-
-
 ## Depannage
-<br/>
-<br/>
-
-
 <br/>
 <br/>
 
