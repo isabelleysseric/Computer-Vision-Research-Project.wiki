@@ -30,7 +30,7 @@
 <br/>
 
 
-## Type of of Image Segmentation 
+## Type of Segmentation 
 * [Semantic Segmentation](https://paperswithcode.com/task/semantic-segmentation): It involves arranging the pixels in an image based on semantic classes. It assigns a class label to each pixel 
 * [Instance Segmentation](https://paperswithcode.com/task/instance-segmentation): It involves classifying pixels based on the instances of an object (as opposed to object classes). It detects and segments each object instance.
 * [Panoptic Segmentation](https://arxiv.org/abs/1801.00868): It involves as a combination of semantic and instance segmentation. It detects and segments each object instance while assigning a class label to each pixel.<br/>
@@ -151,10 +151,5 @@ It consists of primary 360º panoramas with annotated room layouts, windows, doo
 [0] Article from Wikipedia on [*AlexNet*](https://en.wikipedia.org/wiki/AlexNet)<br/>
 [00] Article from Wikipedia on [*ResNet*](https://en.wikipedia.org/wiki/Residual_neural_network) architecture<br/>
 <br/> 
-<br/>
-
-
-## Tutoriels
-<br/>
 <br/>
 
