@@ -24,12 +24,14 @@
 
 
 ## Introduction
+<p align='justify'>The Matterport3D dataset is a large RGB-D dataset for scene understanding in indoor environments. It contains 10,800 panoramic views inside 90 real building-scale scenes, constructed from 194,400 RGB-D images. Each scene is a residential building consisting of multiple rooms and floor levels, and is annotated with surface construction, camera poses, and semantic segmentation.[1]</p>
 <br/>
 <br/>
 
 
 
 ## Ressources
+[1] Article [Matterport3D dataset](https://paperswithcode.com/dataset/matterport3d) on *Paper With Code* website.
 <br/>
 <br/>
 
