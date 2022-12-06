@@ -20,12 +20,19 @@
 ## Introduction
 <p align='justify'>Semantic segmentation or image segmentation consists in classifying each pixel of the image according to the category to which it belongs.</p>
 <br/>
+
+  <img src="https://miro.medium.com/max/640/1*wbaUQkYzRhvmd7IjKJjjCg.gif" /><br/>
+  Figure – Semantic Segmentation.<br/>
+</p>
 <br/>
+<br/>
+
 
 ## Type of of Image Segmentation 
 * [Semantic Segmentation](https://paperswithcode.com/task/semantic-segmentation): It involves arranging the pixels in an image based on semantic classes. It assigns a class label to each pixel 
 * [Instance Segmentation](https://paperswithcode.com/task/instance-segmentation): It involves classifying pixels based on the instances of an object (as opposed to object classes). It detects and segments each object instance.
 * [Panoptic Segmentation](https://arxiv.org/abs/1801.00868): It involves as a combination of semantic and instance segmentation. It detects and segments each object instance while assigning a class label to each pixel.<br/>
+<br/>
 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/type_segmantation.png" /><br/>
