@@ -21,6 +21,7 @@
 <p align='justify'>Semantic segmentation or image segmentation consists in classifying each pixel of the image according to the category to which it belongs.</p>
 <br/>
 
+<p align='center'>
   <img src="https://miro.medium.com/max/640/1*wbaUQkYzRhvmd7IjKJjjCg.gif" /><br/>
   Figure – Semantic Segmentation.<br/>
 </p>
