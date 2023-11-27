@@ -3,6 +3,9 @@
   <i>Instance segmentation, Depth & Position Estimation</i></h1>
   <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/image_originale_avec_trois_resultats.png" />
 </p> 
+<p align='center'>
+  <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/image_originale_avec_trois_resultats.png" />
+</p>
 
 <p align='center'>
   <a href="https://github.com/isabelleysseric/Computer-Vision-Research-Project">Computer-Vision-Research-Project</a> (GitHub)
