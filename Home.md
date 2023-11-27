@@ -1,6 +1,6 @@
 <p align='center'>
   <h1>Semantic segmentation of panoramic images<br/>
-  <i>Instance segmentation, Depth & Position Estimation</i></h1>
+  <i>Instance segmentation, Depth & Position Estimation</i></h1><br/>
 </p> 
 <p align='center'>
   <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/image_originale_avec_trois_resultats.png" />
