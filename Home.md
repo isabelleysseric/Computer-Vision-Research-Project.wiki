@@ -5,9 +5,6 @@
 </p> 
 
 <p align='center'>
-  <h1>Semantic segmentation of panoramic images<br>
-  <i>Instance segmentation, Depth & Position Estimation</i></h1><br>
-  <img src="https://github.com/isabelleysseric/Computer-Vision-Research-Project/blob/master/images/image_originale_avec_trois_resultats.png" />
   <a href="https://github.com/isabelleysseric/Computer-Vision-Research-Project">Computer-Vision-Research-Project</a> (GitHub)
   &nbsp; • &nbsp;<a href="https://github.com/isabelleysseric/Computer-Vision-Research-Project/wiki">Computer-Vision-Research-Project</a> (Wiki)
   &nbsp; • &nbsp;<a href="http://vision.gel.ulaval.ca/fr/about/index.php">LVSN</a> (Research Laboratory)
